@@ -18,6 +18,7 @@ I work on machine learning for medical video and on the engineering around model
 
 | repository | what it is |
 |---|---|
+| [rewards-ds-lab](https://github.com/ItsKowshik/rewards-ds-lab) | A/B testing with CUPED and uplift, a 30-day user value model checked on later cohorts, and a SQL event pipeline, all on synthetic data with a known true effect; 5 tests |
 | [Grounded_RAG](https://github.com/ItsKowshik/Grounded_RAG) | Retrieval-augmented QA that cites sources and refuses, with an evaluation harness and 28 tests |
 | [MLOps_AI](https://github.com/ItsKowshik/MLOps_AI) | Casting defect detection with MLflow, DVC, Airflow, TorchServe, FastAPI, Prometheus and Grafana |
 | [LiveImageCaptioning](https://github.com/ItsKowshik/LiveImageCaptioning) | BLIP captioning app with Prometheus, Grafana and Alertmanager monitoring |
