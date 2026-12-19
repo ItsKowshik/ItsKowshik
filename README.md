@@ -20,6 +20,7 @@ I work on machine learning for medical video and on the engineering around model
 |---|---|
 | [rewards-ds-lab](https://github.com/ItsKowshik/rewards-ds-lab) | A/B testing with CUPED and uplift, a 30-day user value model checked on later cohorts, and a SQL event pipeline, all on synthetic data with a known true effect; 5 tests |
 | [Grounded_RAG](https://github.com/ItsKowshik/Grounded_RAG) | Retrieval-augmented QA that cites sources and refuses, with an evaluation harness and 28 tests |
+| [Ad_Variant_Studiio](https://github.com/ItsKowshik/Ad_Variant_Studiio) | Brief to checked ad variants: rules that reject with a reason, a refill loop (fully filled requests 21% to 90%) and a SQLite usage log; model parts are mocked, 39 tests |
 | [MLOps_AI](https://github.com/ItsKowshik/MLOps_AI) | Casting defect detection with MLflow, DVC, Airflow, TorchServe, FastAPI, Prometheus and Grafana |
 | [LiveImageCaptioning](https://github.com/ItsKowshik/LiveImageCaptioning) | BLIP captioning app with Prometheus, Grafana and Alertmanager monitoring |
 | [DL_A3](https://github.com/ItsKowshik/DL_A3) | Transformer for German to English translation from scratch, about 37 BLEU greedy, five ablations |
