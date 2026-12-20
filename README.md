@@ -1,10 +1,14 @@
-# Kowshik Arko Dey
+<p align="center">
+  <img src="banner.svg" alt="Kowshik Arko Dey: machine learning for surgical video" width="100%">
+</p>
 
 M.Tech in Data Science and AI at IIT Madras. Dual-degree B.Eng. in Electrical and Computer Engineering from the ZJU-UIUC Joint Institute, Zhejiang University (2024).
 
 I work on machine learning for medical video and on the engineering around models. I am looking for entry-level AI, machine learning and data science roles and am open to relocating.
 
-**Site:** https://itskowshik.github.io &nbsp;|&nbsp; **LinkedIn:** https://www.linkedin.com/in/kowshik-d-8595b9453/ &nbsp;|&nbsp; **Email:** kowshikisme@gmail.com
+[![Site](https://img.shields.io/badge/Site-itskowshik.github.io-0E3B38?style=for-the-badge)](https://itskowshik.github.io)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Kowshik_Arko_Dey-0E3B38?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kowshik-d-8595b9453/)
+[![Email](https://img.shields.io/badge/Email-kowshikisme@gmail.com-D6324A?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kowshikisme@gmail.com)
 
 ## Thesis (in progress)
 
@@ -31,4 +35,16 @@ I work on machine learning for medical video and on the engineering around model
 
 ## Tools
 
-Python, PyTorch, NumPy, scikit-learn, Hugging Face Transformers, timm, Weights & Biases, MLflow, DVC, Airflow, Docker, FastAPI, Streamlit, Prometheus, Grafana, Slurm, LaTeX.
+![Python](https://img.shields.io/badge/Python-0E3B38?style=flat-square&logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-0E3B38?style=flat-square&logo=pytorch&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-0E3B38?style=flat-square&logo=scikitlearn&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-0E3B38?style=flat-square&logo=huggingface&logoColor=white)
+![MLflow](https://img.shields.io/badge/MLflow-0E3B38?style=flat-square&logo=mlflow&logoColor=white)
+![DVC](https://img.shields.io/badge/DVC-0E3B38?style=flat-square&logo=dvc&logoColor=white)
+![Airflow](https://img.shields.io/badge/Airflow-0E3B38?style=flat-square&logo=apacheairflow&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-0E3B38?style=flat-square&logo=docker&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-0E3B38?style=flat-square&logo=fastapi&logoColor=white)
+![Prometheus](https://img.shields.io/badge/Prometheus-0E3B38?style=flat-square&logo=prometheus&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-0E3B38?style=flat-square&logo=grafana&logoColor=white)
+
+Also NumPy, timm, Weights & Biases, Streamlit, Slurm and LaTeX.

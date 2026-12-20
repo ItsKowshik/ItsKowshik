@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 260" width="900" height="260" role="img" aria-label="Kowshik: ML for surgical video">
+  <rect width="900" height="260" rx="16" fill="#06201F"/>
+  <defs>
+    <radialGradient id="t" cx="45%" cy="42%" r="60%"><stop offset="0" stop-color="#E9A58F"/><stop offset=".6" stop-color="#C8705E"/><stop offset="1" stop-color="#6E2B27"/></radialGradient>
+    <radialGradient id="b"><stop offset="0" stop-color="#96120F" stop-opacity=".95"/><stop offset="1" stop-color="#D6324A" stop-opacity="0"/></radialGradient>
+    <radialGradient id="v" r="50%"><stop offset=".65" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".9"/></radialGradient>
+    <clipPath id="c"><circle cx="740" cy="130" r="108"/></clipPath>
+  </defs>
+  <g clip-path="url(#c)">
+    <rect x="620" y="10" width="240" height="240" fill="url(#t)"/>
+    <circle cx="715" cy="165" r="10" fill="url(#b)"><animate attributeName="r" values="10;70;10" dur="6s" repeatCount="indefinite"/></circle>
+    <line x1="860" y1="20" x2="760" y2="95" stroke="#cfd8d7" stroke-width="18" stroke-linecap="round"><animate attributeName="x2" values="760;720;760" dur="6s" repeatCount="indefinite"/></line>
+    <rect x="620" y="10" width="240" height="240" fill="url(#v)"/>
+  </g>
+  <circle cx="740" cy="130" r="110" fill="none" stroke="#1f5551" stroke-width="3"/>
+  <text x="48" y="108" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="42" font-weight="700" fill="#EDF3F1">Kowshik Arko Dey</text>
+  <text x="48" y="150" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="20" fill="#9FB4B1">Machine learning for surgical video</text>
+  <text x="48" y="182" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="16" fill="#9FB4B1">M.Tech, Data Science and AI · IIT Madras</text>
+  <polyline fill="none" stroke="#D6324A" stroke-width="2.5" stroke-linejoin="round" points="48,226 120,225 170,224 210,214 240,200 270,214 310,224 380,225 440,223 480,205 520,176 560,168 600,190">
+    <animate attributeName="stroke-dasharray" values="0 1000;1000 0" dur="4s" repeatCount="indefinite"/></polyline>
+</svg>
